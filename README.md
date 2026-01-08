@@ -366,33 +366,9 @@ in the Software without restriction...
 
 ---
 
-## 👥 致谢
-
-### 🎓 原论文作者
-- **Fangzhou Li** - 算法发明者
-- **其他贡献者** - 学术研究团队
-
-### 🛠️ 技术栈
-- **OpenCV** - 计算机视觉库
-- **CMake** - 构建系统
-- **GCC/Clang** - 编译器
-
-### 🌟 灵感来源
-本项目基于以下研究工作：
-- [Li et al., "Destriping of Remote Sensing Images with Hybrid Model"](https://example.com)
 
 ---
 
-<div align="center">
-
-**🎉 如果这个项目对你有帮助，请给我们一个 Star! 🌟**
-
-💬 **有问题？** [创建 Issue](https://github.com/your-repo/issues) |
-📧 **联系我们** [your-email@example.com](mailto:your-email@example.com) |
-🌐 **项目主页** [https://github.com/your-repo](https://github.com/your-repo)
-
----
-
-*最后更新: 2024年11月*
+*最后更新: 2025年11月*
 </div>
 
