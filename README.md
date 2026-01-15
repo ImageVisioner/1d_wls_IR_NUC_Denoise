@@ -327,19 +327,6 @@ A: 尝试以下优化：
 
 ---
 
-## 🤝 贡献指南
-
-### 🐛 报告问题
-
-使用 [GitHub Issues](https://github.com/your-repo/issues) 报告 bug 或请求新功能。
-
-### 🔀 提交代码
-
-1. Fork 本项目
-2. 创建特性分支：`git checkout -b feature/amazing-feature`
-3. 提交更改：`git commit -m 'Add amazing feature'`
-4. 推送到分支：`git push origin feature/amazing-feature`
-5. 创建 Pull Request
 
 ### 📝 代码规范
 
